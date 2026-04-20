@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eduardo Abreu — Dev Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div id="topbar">
+        <div class="window-dots">
+            <div class="dot dot-red"></div>
+            <div class="dot dot-yellow"></div>
+            <div class="dot dot-green"></div>
+        </div>
+        <div class="window-title">eduardo@portfolio:~$</div>
+        <button id="lang-toggle" onclick="toggleLang()" title="Switch language">
+            <span id="flag-active">🇺🇸</span>
+            <span id="lang-label">EN</span>
+            <span class="lang-divider">/</span>
+            <span id="flag-other">🇧🇷</span>
+            <span id="lang-other">PT</span>
+        </button>
+    </div>
+
+    <div class="container">
+
+        <section id="hero">
+            <pre class="ascii-art" id="ascii">
+              ___  ___  _   _   _   ___  ___   ___
+             | __||   \| | | | /_\ | _ \|   \ / _ \
+             | _| | |) | |_| |/ _ \|   /| |) | (_) |
+             |___||___/ \___/_/ \_\|_|_\|___/ \___/
+            </pre>
+            <div class="hero-info">
+                <div class="hero-name"><span class="prompt-gt">&gt;</span> Eduardo do Prado Abreu</div>
+                <div class="hero-title" data-en="Full Stack Developer" data-pt="Full Stack Developer">Full Stack Developer</div>
+                <div class="hero-meta">
+                    📍 <span data-en="Alvorada, RS, Brazil" data-pt="Alvorada, RS, Brasil">Alvorada, RS, Brazil</span>
+                    &nbsp;•&nbsp;
+                    <span class="hl-yellow" data-en="23 y/o" data-pt="23 anos">23 y/o</span>
+                    &nbsp;•&nbsp;
+                    <span data-en="Systems Analysis & Development" data-pt="Análise e Desenvolvimento de Sistemas">Systems Analysis &amp; Development</span>
+                </div>
+            </div>
+
+            <nav class="nav-section" style="margin-top:1.5rem">
+                <button class="nav-btn" onclick="scrollToId('about')"   data-en="./about"      data-pt="./sobre">./about</button>
+                <button class="nav-btn" onclick="scrollToId('exp')"     data-en="./experience" data-pt="./experiencia">./experience</button>
+                <button class="nav-btn" onclick="scrollToId('skills')"  data-en="./skills"     data-pt="./skills">./skills</button>
+                <button class="nav-btn" onclick="scrollToId('contact')" data-en="./contact"    data-pt="./contato">./contact</button>
+            </nav>
+
+            <div class="status-bar">
+                <div class="status-item">
+                    <div class="status-dot"></div>
+                    <span class="status-label">status:</span>
+                    <span class="status-val" data-en="available" data-pt="disponível">available</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">uptime:</span>
+                    <span class="status-val" id="uptime">calculating...</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">stack:</span>
+                    <span class="status-val">Node.js · React · PostgreSQL · Docker</span>
+                </div>
+                <div class="status-item">
+                    <span class="status-label">os:</span>
+                    <span class="status-val">Linux 🐧</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="prompt-line">
+                <span class="prompt-user">eduardo</span><span class="prompt-at">@</span><span class="prompt-host">portfolio</span><span class="prompt-colon">:</span><span class="prompt-path" data-en="~/about" data-pt="~/sobre">~/about</span><span class="prompt-dollar">$</span>
+                <span class="prompt-cmd" data-en="cat profile.txt" data-pt="cat perfil.txt">cat profile.txt</span>
+            </div>
+            <div class="term-box">
+                <p class="about-text"
+                    data-en='<span class="hl-green">Full Stack Developer</span> with experience across the entire system lifecycle, from conception to production deployment. Strong background in the <span class="hl-yellow">healthcare sector</span>, with the ability to quickly adapt to different environments and challenges. Solid knowledge in <span class="hl-cyan">RESTful API</span> development, integrations with external systems, database management, and DevOps. Results-oriented professional, capable of working both independently and as part of a team.'
+                    data-pt='Developer <span class="hl-green">Full Stack</span> com experiência em todo o ciclo de vida dos sistemas, da concepção ao deploy em produção. Histórico sólido no <span class="hl-yellow">setor de saúde</span>, com capacidade de adaptação rápida a diferentes ambientes e desafios. Conhecimento consolidado em desenvolvimento de <span class="hl-cyan">APIs RESTful</span>, integrações com sistemas externos, gerenciamento de banco de dados e DevOps. Profissional orientado a resultados, capaz de trabalhar de forma independente ou em equipe.'>
+                    <span class="hl-green">Full Stack Developer</span> with experience across the entire system lifecycle, from conception to production deployment. Strong background in the <span class="hl-yellow">healthcare sector</span>, with the ability to quickly adapt to different environments and challenges. Solid knowledge in <span class="hl-cyan">RESTful API</span> development, integrations with external systems, database management, and DevOps. Results-oriented professional, capable of working both independently and as part of a team.
+                </p>
+            </div>
+        </section>
+
+        <section class="section" id="exp">
+            <div class="prompt-line">
+                <span class="prompt-user">eduardo</span><span class="prompt-at">@</span><span class="prompt-host">portfolio</span><span class="prompt-colon">:</span><span class="prompt-path" data-en="~/experience" data-pt="~/experiencia">~/experience</span><span class="prompt-dollar">$</span>
+                <span class="prompt-cmd">ls -lt jobs/</span>
+            </div>
+            <div class="term-box">
+
+                <div class="exp-item">
+                    <div class="exp-title" data-en="Full Stack Developer" data-pt="Full Stack Developer">Full Stack Developer</div>
+                    <div class="exp-company" data-en="Healthcare Company" data-pt="Empresa de Saúde">Healthcare Company</div>
+                    <div class="exp-period">2025 – <span data-en="present" data-pt="presente">present</span></div>
+                    <ul class="exp-bullets"
+                        data-en-items='["Development and maintenance of systems focused on the healthcare sector","Creation and integration of RESTful APIs with internal systems and external laboratories","Implementation of authentication systems","Database modeling and maintenance using PostgreSQL, Liquibase, and Prisma","Development of responsive and intuitive frontend interfaces, applying UX/UI principles"]'
+                        data-pt-items='["Desenvolvimento e manutenção de sistemas no setor de saúde","Criação e integração de APIs RESTful com sistemas internos e laboratórios externos","Implementação de sistemas de autenticação","Modelagem e manutenção de banco de dados com PostgreSQL, Liquibase e Prisma","Desenvolvimento de interfaces frontend responsivas aplicando princípios de UX/UI"]'>
+                        <li>Development and maintenance of systems focused on the healthcare sector</li>
+                        <li>Creation and integration of RESTful APIs with internal systems and external laboratories</li>
+                        <li>Implementation of authentication systems</li>
+                        <li>Database modeling and maintenance using PostgreSQL, Liquibase, and Prisma</li>
+                        <li>Development of responsive and intuitive frontend interfaces, applying UX/UI principles</li>
+                    </ul>
+                </div>
+
+                <div class="exp-item">
+                    <div class="exp-title" data-en="Junior Systems Analyst" data-pt="Analista de Sistemas Júnior">Junior Systems Analyst</div>
+                    <div class="exp-company" data-en="Healthcare Company" data-pt="Empresa de Saúde">Healthcare Company</div>
+                    <div class="exp-period">2023 – 2025</div>
+                    <ul class="exp-bullets"
+                        data-en-items='["Systems analysis and advanced support for clients in the healthcare sector","Creation and maintenance of databases, as well as configuration of staging and production environments","Docker management via Linux terminal and Portainer, including stack creation for deployment","Installation of laboratory equipment drivers and system item registration","Client support: meetings to define timelines, remote support via SSH, and client infrastructure documentation","Development of Bash scripts for task automation and resolution of specific issues"]'
+                        data-pt-items='["Análise de sistemas e suporte avançado a clientes do setor de saúde","Criação e manutenção de bancos de dados e configuração de ambientes staging e produção","Gerenciamento de Docker via terminal Linux e Portainer, criação de stacks para deploy","Instalação de drivers de equipamentos de laboratório e registro de itens no sistema","Suporte ao cliente: reuniões para definição de prazos, suporte remoto via SSH e documentação de infraestrutura","Desenvolvimento de scripts Bash para automação de tarefas"]'>
+                        <li>Systems analysis and advanced support for clients in the healthcare sector</li>
+                        <li>Creation and maintenance of databases, as well as configuration of staging and production environments</li>
+                        <li>Docker management via Linux terminal and Portainer, including stack creation for deployment</li>
+                        <li>Installation of laboratory equipment drivers and system item registration</li>
+                        <li>Client support: meetings to define timelines, remote support via SSH, and client infrastructure documentation</li>
+                        <li>Development of Bash scripts for task automation and resolution of specific issues</li>
+                    </ul>
+                </div>
+
+                <div class="exp-item">
+                    <div class="exp-title" data-en="IT Support Intern" data-pt="Estagiário de TI">IT Support Intern</div>
+                    <div class="exp-company" data-en="Healthcare Company" data-pt="Empresa de Saúde">Healthcare Company</div>
+                    <div class="exp-period">2023</div>
+                    <ul class="exp-bullets"
+                        data-en-items='["Introduction to IT technologies: Docker, SQL, system integration, TCP/IP networks and serial communication (RS-232) for laboratory equipment","Customer service and technical support via helpdesk","Participation in the creation of staging environments and registration of laboratory items","Initial experience with the software integration module and usability practices"]'
+                        data-pt-items='["Introdução a tecnologias de TI: Docker, SQL, integração de sistemas e redes TCP/IP e comunicação serial (RS-232) para equipamentos de laboratório","Atendimento ao cliente e suporte técnico via helpdesk","Participação na criação de ambientes de homologação e registro de itens laboratoriais","Experiência inicial com o módulo de integração de software e boas práticas de usabilidade"]'>
+                        <li>Introduction to IT technologies: Docker, SQL, system integration, TCP/IP networks and serial communication (RS-232) for laboratory equipment</li>
+                        <li>Customer service and technical support via helpdesk</li>
+                        <li>Participation in the creation of staging environments and registration of laboratory items</li>
+                        <li>Initial experience with the software integration module and usability practices</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="prompt-line">
+                <span class="prompt-user">eduardo</span><span class="prompt-at">@</span><span class="prompt-host">portfolio</span><span class="prompt-colon">:</span><span class="prompt-path">~/skills</span><span class="prompt-dollar">$</span>
+                <span class="prompt-cmd">neofetch --skills</span>
+            </div>
+            <div class="term-box">
+                <div class="skills-grid">
+
+                    <div class="skill-group">
+                        <div class="skill-group-title">⚙️ Back-end &amp; APIs</div>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">NestJS</span>
+                        <span class="skill-tag">LoopBack</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">RESTful APIs</span>
+                        <span class="skill-tag">TypeORM</span>
+                        <span class="skill-tag">Prisma</span>
+                    </div>
+
+                    <div class="skill-group">
+                        <div class="skill-group-title">🖥️ Front-end</div>
+                        <span class="skill-tag cyan">React</span>
+                        <span class="skill-tag cyan">Angular.js</span>
+                        <span class="skill-tag cyan">TypeScript</span>
+                        <span class="skill-tag cyan">JavaScript</span>
+                        <span class="skill-tag cyan">HTML5</span>
+                        <span class="skill-tag cyan">CSS3</span>
+                        <span class="skill-tag cyan">jQuery</span>
+                        <span class="skill-tag cyan">Bootstrap</span>
+                    </div>
+
+                    <div class="skill-group">
+                        <div class="skill-group-title">🗄️ <span data-en="Databases" data-pt="Banco de Dados">Databases</span></div>
+                        <span class="skill-tag purple">PostgreSQL</span>
+                        <span class="skill-tag purple">Liquibase</span>
+                    </div>
+
+                    <div class="skill-group">
+                        <div class="skill-group-title">🐧 DevOps &amp; Linux</div>
+                        <span class="skill-tag orange">Docker</span>
+                        <span class="skill-tag orange">Nginx</span>
+                        <span class="skill-tag orange">Linux</span>
+                        <span class="skill-tag orange">Bash Shell</span>
+                        <span class="skill-tag orange">Portainer</span>
+                    </div>
+
+                    <div class="skill-group">
+                        <div class="skill-group-title">📱 Mobile</div>
+                        <span class="skill-tag">Android</span>
+                        <span class="skill-tag">Kotlin</span>
+                        <span class="skill-tag">Ionic</span>
+                        <span class="skill-tag">React Native</span>
+                    </div>
+
+                    <div class="skill-group">
+                        <div class="skill-group-title">🎓 <span data-en="Education" data-pt="Formação">Education</span></div>
+                        <p style="color:var(--text);font-size:.8rem;line-height:1.6">
+                            <span data-en="Associate Degree in Systems Analysis and Development" data-pt="Tecnólogo em Análise e Desenvolvimento de Sistemas">Associate Degree in Systems Analysis and Development</span><br>
+                            <span style="color:var(--text-dim);font-size:.75rem">Porto Alegre / RS</span>
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="prompt-line">
+                <span class="prompt-user">eduardo</span><span class="prompt-at">@</span><span class="prompt-host">portfolio</span><span class="prompt-colon">:</span><span class="prompt-path" data-en="~/contact" data-pt="~/contato">~/contact</span><span class="prompt-dollar">$</span>
+                <span class="prompt-cmd" data-en="ping eduardo --contact" data-pt="ping eduardo --contato">ping eduardo --contact</span>
+            </div>
+            <div class="term-box">
+                <p class="ping-msg" style="color:var(--text-dim);font-size:.82rem;margin-bottom:1rem"
+                    data-en="PING eduardo — packets sent successfully. Response time: fast 🚀"
+                    data-pt="PING eduardo — pacotes enviados com sucesso. Tempo de resposta: rápido 🚀">
+                    PING eduardo — packets sent successfully. Response time: fast 🚀
+                </p>
+                <div class="contact-grid">
+                    <a href="mailto:eduardo@email.com" class="contact-item">
+                        <span class="icon">📧</span>
+                        <span>Email</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/eduardo-abreu-844146251/" target="_blank" class="contact-item">
+                        <span class="icon">💼</span>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/eduardoabr7" target="_blank" class="contact-item">
+                        <span class="icon">🐙</span>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="#" class="contact-item">
+                        <span class="icon">📄</span>
+                        <span data-en="Resume" data-pt="Currículo">Resume</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <span>eduardo@portfolio</span>:~$ echo "Made with ❤️ + Linux + ☕" &nbsp;|&nbsp; <span>v1.0.0</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
